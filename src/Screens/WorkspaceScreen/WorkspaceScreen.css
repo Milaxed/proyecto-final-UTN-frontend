@@ -1,0 +1,112 @@
+.workspace-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+}
+
+.workspace-topbar {
+  background-color: #3F0E40;
+  color: #ffffff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.workspace-topbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.workspace-topbar-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+}
+
+.workspace-topbar-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.workspace-back-link {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.workspace-back-link:hover {
+  text-decoration: underline;
+  color: #f0e6f2;
+}
+
+.workspace-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+}
+
+.workspace-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.workspace-heading {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1d1c1d;
+}
+
+.workspace-id-label {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  word-break: break-all;
+}
+
+.workspace-id-label code {
+  background: #f4f4f6;
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: #1d1c1d;
+}
+
+.workspace-home-btn {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.workspace-home-btn:hover {
+  background-color: var(--color-primary-hover);
+  text-decoration: none;
+}

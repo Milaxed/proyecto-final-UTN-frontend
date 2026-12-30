@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-primary: #611F69;
+  --color-primary-hover: #4A154B;
+  --color-primary-active: #3F0E40;
+  --color-text: #181818;
+  --color-text-muted: #616061;
+  --color-border: #868686;
+  --color-border-soft: #DDDDDD;
+  --color-link: #1264A3;
+  --color-error: #E01E5A;
+  --color-success: #007A5A;
+  --color-focus-ring: rgba(97, 31, 105, 0.25);
+  --font-base: 'Noto Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 12px;
+  --control-height: 44px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-base);
+  color: var(--color-text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.4;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
